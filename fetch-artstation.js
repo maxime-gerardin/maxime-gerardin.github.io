@@ -17,6 +17,8 @@ const CACHE_PATH = path.join(__dirname, "data", "artstation-cache.json");
 const USER_AGENT =
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
 
+const MP4_REGEX = /https:\/\/cdn[a-z]*\.artstation\.com\/p\/video_sources\/[^"'\s<>\\]+\.mp4/i;
+
 function sleep(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }
@@ -116,20 +118,53 @@ async function fetchWithRetry(url, retries = 5, baseDelay = 2000) {
     }
 }
 
+// Récupère du texte (HTML) depuis le contexte de la page, comme browserFetchJson
+async function browserFetchText(url) {
+    return await page.evaluate(async (targetUrl) => {
+        try {
+            const res = await fetch(targetUrl, { credentials: "include" });
+            return { ok: res.ok, status: res.status, text: await res.text() };
+        } catch (err) {
+            return { ok: false, status: 0, error: String(err) };
+        }
+    }, url);
+}
+
 async function fetchArtstationVideoClip(embedHtml) {
-    const match = embedHtml?.match(
-        /video_clips\/([0-9a-f-]{36})\/embed\.html\?s=([^&'"]+)&t=([^&'"]+)/
-    );
-    if (!match) return null;
-    const [, uuid, sToken, tToken] = match;
-    const url = `https://www.artstation.com/api/v2/animation/video_clips/${uuid}.json?s=${sToken}&t=${tToken}`;
-    try {
-        const result = await fetchWithRetry(url);
-        if (!result?.ok) return null;
-        return result.json?.video_sources?.[0]?.video_url ?? null;
-    } catch (err) {
-        console.warn("Erreur video_clip:", err.message);
+    const m = embedHtml?.match(/src=['"]([^'"]+video_clips\/[^'"]+embed\.html[^'"]*)['"]/i);
+    if (!m) {
+        console.warn("  ⚠ video_clip : src de l'iframe introuvable");
         return null;
+    }
+    const embedUrl = m[1].replace(/&amp;/g, "&");
+
+    // 1) Rapide : fetch de la page d'embed depuis le navigateur
+    const res = await browserFetchText(embedUrl);
+    if (res.ok) {
+        const mm = res.text.match(MP4_REGEX);
+        if (mm) return mm[0];
+        console.warn("  ⚠ video_clip : page d'embed OK mais aucune URL mp4 dedans");
+    } else {
+        console.warn(`  ⚠ video_clip : embed HTTP ${res.status}, essai via navigation`);
+    }
+
+    // 2) Secours : ouvrir la page d'embed comme le ferait un iframe
+    const embedPage = await context.newPage();
+    try {
+        await embedPage.goto(embedUrl, {
+            waitUntil: "domcontentloaded",
+            timeout: 30000,
+            referer: "https://www.artstation.com/",
+        });
+        const mm = (await embedPage.content()).match(MP4_REGEX);
+        if (mm) return mm[0];
+        console.warn("  ⚠ video_clip : aucune URL mp4 via la navigation non plus");
+        return null;
+    } catch (err) {
+        console.warn("  ⚠ video_clip :", err.message.split("\n")[0]);
+        return null;
+    } finally {
+        await embedPage.close();
     }
 }
 
@@ -241,11 +276,17 @@ function extractYoutubeLink(asset) {
     return { text: linkText, url: `https://www.youtube.com/watch?v=${match[1]}` };
 }
 
-async function fetchProjectDetails(summary) {
+async function fetchProjectDetails(summary, previous) {
     const hashId = summary.hash_id;
     const result = await fetchWithRetry(`https://www.artstation.com/projects/${hashId}.json`);
     if (!result?.ok) throw new Error(`Projet ${hashId} introuvable (${result?.status})`);
     const data = result.json;
+
+    // Anciennes vidéos valides du projet (url non nulle)
+    const prevVideos = (previous?.assets ?? []).filter(a => a.type === "video" && a.url);
+    const prevVideoById = new Map(prevVideos.filter(a => a.assetId).map(a => [a.assetId, a]));
+    const prevVideosByPosition = (previous?.assets ?? []).filter(a => a.type === "video");
+    let videoIndex = 0;
 
     const simplifiedAssets = [];
     const links = [];
@@ -253,6 +294,7 @@ async function fetchProjectDetails(summary) {
     for (const asset of data.assets ?? []) {
         if (asset.asset_type === "image") {
             simplifiedAssets.push({
+                assetId: asset.id,
                 type: asset.asset_type,
                 url: asset.image_url,
                 description: asset.title || null,
@@ -263,8 +305,33 @@ async function fetchProjectDetails(summary) {
         if (!asset.has_embedded_player) continue;
 
         if (asset.asset_type === "video_clip") {
-            const videoUrl = await fetchArtstationVideoClip(asset.player_embedded);
+            const index = videoIndex++;
+            let videoUrl = await fetchArtstationVideoClip(asset.player_embedded);
+
+            if (!videoUrl) {
+                // Fallback 1 : même asset (par id)
+                let old = prevVideoById.get(asset.id);
+
+                // Fallback 2 : même position ET même description
+                if (!old) {
+                    const candidate = prevVideosByPosition[index];
+                    if (candidate?.url && (candidate.description ?? null) === (asset.title || null)) {
+                        old = candidate;
+                    }
+                }
+
+                if (old) {
+                    console.warn(`  ↩ vidéo ${asset.id} : ancienne URL conservée`);
+                    videoUrl = old.url;
+                }
+            }
+
+            if (!videoUrl) {
+                throw new Error(`URL vidéo introuvable pour l'asset ${asset.id}`);
+            }
+
             simplifiedAssets.push({
+                assetId: asset.id,
                 type: "video",
                 url: videoUrl,
                 description: asset.title || null,
@@ -356,7 +423,7 @@ async function main() {
             }
 
             try {
-                const details = await fetchProjectDetails(summary);
+                const details = await fetchProjectDetails(summary, previous);
                 fetchedCount++;
                 const isPro = details.tags.includes(TAG_PRO);
                 const hasTag = details.tags.includes(TAG_SIDE) || isPro;

@@ -14,61 +14,73 @@
     "url": "https://www.artstation.com/artwork/wOr4rY",
     "assets": [
       {
+        "assetId": 102897750,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/503/770/shot01.mp4",
         "description": null
       },
       {
+        "assetId": 102897756,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/102/897/756/large/maxime-gerardin-still-2026-10-02-144215-1-15-1.webp?1790945028",
         "description": null
       },
       {
+        "assetId": 102897759,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/503/771/shot02.mp4",
         "description": null
       },
       {
+        "assetId": 102897766,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/102/897/766/large/maxime-gerardin-still-2026-10-02-144226-1-16-1.webp?1790945046",
         "description": null
       },
       {
+        "assetId": 102897773,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/503/772/shot03.mp4",
         "description": null
       },
       {
+        "assetId": 102897793,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/503/773/shot04.mp4",
         "description": null
       },
       {
+        "assetId": 102897796,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/102/897/796/large/maxime-gerardin-still-2026-10-02-144232-1-18-1.webp?1790945095",
         "description": null
       },
       {
+        "assetId": 102897824,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/503/774/shot05.mp4",
         "description": null
       },
       {
+        "assetId": 102897828,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/102/897/828/large/maxime-gerardin-still-2026-10-02-144235-1-19-1.webp?1790945142",
         "description": null
       },
       {
+        "assetId": 102897836,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/503/775/shot06.mp4",
         "description": null
       },
       {
+        "assetId": 102897839,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/102/897/839/large/maxime-gerardin-still-2026-10-02-144238-1-20-1.webp?1790945173",
         "description": null
       },
       {
+        "assetId": 102897845,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/503/776/shot07.mp4",
         "description": null
@@ -102,28 +114,33 @@
     "url": "https://www.artstation.com/artwork/b05vOa",
     "assets": [
       {
+        "assetId": 101913250,
         "type": "video",
-        "url": null,
+        "url": "https://cdn.artstation.com/p/video_sources/003/445/073/timeline-1.mp4",
         "description": null
       },
       {
+        "assetId": 101905335,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/101/905/335/large/maxime-gerardin-still-2026-08-26-115005-1-8-1.webp?1787738082",
         "description": null
       },
       {
+        "assetId": 101905393,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/101/905/393/large/maxime-gerardin-clayrender.webp?1787738249",
         "description": null
       },
       {
+        "assetId": 101905309,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/101/905/309/large/maxime-gerardin-capture-d-ecran-2026-08-26-115246.webp?1787737980",
         "description": null
       },
       {
+        "assetId": 101905408,
         "type": "video",
-        "url": null,
+        "url": "https://cdn.artstation.com/p/video_sources/003/444/588/2026-08-26-02-08-08.mp4",
         "description": "showcase of the waves crashing on the beach"
       }
     ],
@@ -154,31 +171,37 @@
     "url": "https://www.artstation.com/artwork/1L8EEq",
     "assets": [
       {
+        "assetId": 101219782,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/101/219/782/large/maxime-gerardin-finalexport-v002-1-5-1.webp?1785466720",
         "description": "Updated Version after a few retakes (after posting)"
       },
       {
+        "assetId": 101190388,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/402/327/breakdown.mp4",
         "description": "breakdown"
       },
       {
+        "assetId": 101200520,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/402/745/sequenceexport.mp4",
         "description": null
       },
       {
+        "assetId": 101190249,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/101/190/249/large/maxime-gerardin-clayrender.webp?1785371504",
         "description": "clay"
       },
       {
+        "assetId": 101190265,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/101/190/265/large/maxime-gerardin-viewport.webp?1785371552",
         "description": "viewport"
       },
       {
+        "assetId": 101190525,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/101/190/525/large/maxime-gerardin-capture-d-ecran-2026-07-30-024647.webp?1785372593",
         "description": "I also built my own \"Astigmatism\" node in blender's compositor. Inspired by the anamorphic edge blur gizmos in Nuke"
@@ -192,7 +215,7 @@
       },
       {
         "name": "Gaea",
-        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/039/999/default/Gaea_Icon_256.png?1549036528"
+        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/039/999/default/Gaea_Logo2_Yellow.png?1795129570"
       },
       {
         "name": "DaVinci Resolve",
@@ -215,21 +238,25 @@
     "url": "https://www.artstation.com/artwork/V25V8P",
     "assets": [
       {
+        "assetId": 100769160,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/100/769/160/large/maxime-gerardin-still-2026-07-14-045851-1-42-1.webp?1784000154",
         "description": null
       },
       {
+        "assetId": 102705883,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/492/412/okonswip2.mp4",
         "description": "work in progress - animation"
       },
       {
+        "assetId": 99189675,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/099/189/675/large/maxime-gerardin-still-2026-05-19-200322-1-21-1.webp?1779213859",
         "description": null
       },
       {
+        "assetId": 99197899,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/284/449/wips.mp4",
         "description": null
@@ -266,21 +293,25 @@
     "url": "https://www.artstation.com/artwork/BkAgRl",
     "assets": [
       {
+        "assetId": 98893903,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/098/893/903/large/maxime-gerardin-finalexport-grading-2-1-1.webp?1778361424",
         "description": null
       },
       {
+        "assetId": 98894136,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/266/076/2026-05-09-23-02-25.mp4",
         "description": null
       },
       {
+        "assetId": 98894145,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/098/894/145/large/maxime-gerardin-image.webp?1778360696",
         "description": "3 Custom nodes I made using the \"Bundles\" blender feature in Blender's shader editor, to conveniently mix set of PBR textures for a single shader."
       },
       {
+        "assetId": 98894260,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/266/080/pbr-mixing-showcase.mp4",
         "description": "showcase of the pbr mixing workflow for this project's ground material"
@@ -315,21 +346,25 @@
     "url": "https://www.artstation.com/artwork/4NZBx4",
     "assets": [
       {
+        "assetId": 96044378,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/096/044/378/large/maxime-gerardin-planessky-compandgrading4k-1-12-1.webp?1770211246",
         "description": null
       },
       {
+        "assetId": 96044861,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/096/044/861/large/maxime-gerardin-viewportview.webp?1770210850",
         "description": null
       },
       {
+        "assetId": 96045047,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/003/085/284/timeline-1.mp4",
         "description": null
       },
       {
+        "assetId": 96045050,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/096/045/050/large/maxime-gerardin-nouveau-projet-1.webp?1770211175",
         "description": "Subtle retexturing work, I wanted to add more wear to the airplane asset"
@@ -366,81 +401,97 @@
     "url": "https://www.artstation.com/artwork/49QgZL",
     "assets": [
       {
+        "assetId": 71465480,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/069/sh360-v001.mp4",
         "description": "Shot 01"
       },
       {
+        "assetId": 92653495,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/092/653/495/large/maxime-gerardin-sh360-still-grading.webp?1760281844",
         "description": null
       },
       {
+        "assetId": 71465864,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/117/sh515-v003.mp4",
         "description": "Shot 10"
       },
       {
+        "assetId": 71465873,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/119/sh517-v001.mp4",
         "description": "Shot 11"
       },
       {
+        "assetId": 71465890,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/120/sh550-v005.mp4",
         "description": "Shot 12"
       },
       {
+        "assetId": 71465906,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/121/81799e98cb7fb9ea56d3d618e858a414.mp4",
         "description": "The hologram is a setup I made with Blender Geometry Nodes and Shaders"
       },
       {
+        "assetId": 71465923,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/123/sh700-v002.mp4",
         "description": "Shot 13 - The glitch transparent effect is a procuedural setup I made in Cycles Shaders"
       },
       {
+        "assetId": 71465602,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/091/video080001-0081.mp4",
         "description": "WIP - Shot 01"
       },
       {
+        "assetId": 71465610,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/071/465/610/large/maxime-gerardin-sh360-still-it2-grading.jpg?1705261204",
         "description": "Different lighting scenario - Personal Test"
       },
       {
+        "assetId": 71465628,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/096/sh380-v002.mp4",
         "description": "Shot 03"
       },
       {
+        "assetId": 71465638,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/099/sh390-v002.mp4",
         "description": "Shot 04"
       },
       {
+        "assetId": 71465666,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/102/sh400-v002.mp4",
         "description": "Shot 05"
       },
       {
+        "assetId": 71465707,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/108/sh420-v002.mp4",
         "description": "Shot 06"
       },
       {
+        "assetId": 71465734,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/109/sh430-v002.mp4",
         "description": "Shot 07"
       },
       {
+        "assetId": 71465841,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/116/sh540-v003.mp4",
         "description": "Shot 08 - Hologram apparition"
       },
       {
+        "assetId": 71465794,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/114/sh510-v002.mp4",
         "description": "Shot 09"
@@ -473,66 +524,79 @@
     "url": "https://www.artstation.com/artwork/Ev0dnn",
     "assets": [
       {
+        "assetId": 71464139,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/931/sh190-v004.mp4",
         "description": "Shot 01"
       },
       {
+        "assetId": 71464476,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/967/spotify-canvas-01-v2.mp4",
         "description": "Vertical version for Spotify"
       },
       {
+        "assetId": 71464365,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/958/video050001-0128.mp4",
         "description": "WIP - Shot 01"
       },
       {
+        "assetId": 71464403,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/960/sh270-v002.mp4",
         "description": "Shot 02"
       },
       {
+        "assetId": 71464415,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/962/sh300-v001.mp4",
         "description": "Shot 03"
       },
       {
+        "assetId": 71464436,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/965/sh310-v001.mp4",
         "description": "Shot 04"
       },
       {
+        "assetId": 71464570,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/979/sh740-v004.mp4",
         "description": "Shot 05 - Top of the Tower Sequence"
       },
       {
+        "assetId": 71464678,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/011/video060001-0100.mp4",
         "description": "Shot 05 - Before / After"
       },
       {
+        "assetId": 71464707,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/015/sh810-v003.mp4",
         "description": "Shot 06"
       },
       {
+        "assetId": 71464725,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/017/sh850-v001.mp4",
         "description": "Shot 07 (My favorite)"
       },
       {
+        "assetId": 71464910,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/031/video070001-0081.mp4",
         "description": "WIP - Shot 07"
       },
       {
+        "assetId": 71464767,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/022/sh820-v003.mp4",
         "description": "Shot 08"
       },
       {
+        "assetId": 71464810,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/745/025/sh855-v005.mp4",
         "description": "Shot 09"
@@ -574,51 +638,61 @@
     "url": "https://www.artstation.com/artwork/04Kgkw",
     "assets": [
       {
+        "assetId": 71461338,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/750/sh010-v001.mp4",
         "description": "Introduction shot, mountains and ground made with Gaea, Scatter with Geo-Scatter addon"
       },
       {
+        "assetId": 71462626,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/808/video010001-0090.mp4",
         "description": "WIP - Shot 01"
       },
       {
+        "assetId": 71462738,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/823/video020001-0127.mp4",
         "description": "Shot 02 - Closeup of the feet walking, variation between 2 versions"
       },
       {
+        "assetId": 71462820,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/825/sh050-v003.mp4",
         "description": "Shot 03"
       },
       {
+        "assetId": 71462830,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/828/video030001-0062.mp4",
         "description": "WIP - Shot 03"
       },
       {
+        "assetId": 71463029,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/844/nested-sequence-02-v002.mp4",
         "description": "Shot 04"
       },
       {
+        "assetId": 71462861,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/829/sh160-v001.mp4",
         "description": "Shot 05"
       },
       {
+        "assetId": 71462951,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/832/video040001-0062.mp4",
         "description": "WIP - Shot 05"
       },
       {
+        "assetId": 71462987,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/837/sh030-v002.mp4",
         "description": null
       },
       {
+        "assetId": 71463007,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/744/842/sh080-v002.mp4",
         "description": null
@@ -637,7 +711,7 @@
       },
       {
         "name": "Gaea",
-        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/039/999/default/Gaea_Icon_256.png?1549036528"
+        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/039/999/default/Gaea_Logo2_Yellow.png?1795129570"
       },
       {
         "name": "After Effects",
@@ -664,31 +738,37 @@
     "url": "https://www.artstation.com/artwork/04Zvzw",
     "assets": [
       {
+        "assetId": 65384310,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/464/424/shot-01-audio-context.mp4",
         "description": "Same shot but original framing"
       },
       {
+        "assetId": 65384290,
         "type": "video",
         "url": "https://cdn.artstation.com/p/video_sources/001/464/421/wintersolace-wide-shot.mp4",
         "description": "Animated shot that goes in a shortfilm, wide view and a slightly different color grade (I prefer this one)"
       },
       {
+        "assetId": 65384069,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/065/384/069/large/maxime-gerardin-winter-solace-composite-color.jpg?1690238667",
         "description": "Render with some grading"
       },
       {
+        "assetId": 65384105,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/065/384/105/large/maxime-gerardin-raw-render.jpg?1690238763",
         "description": "Raw Render"
       },
       {
+        "assetId": 65384440,
         "type": "image",
         "url": "https://cdna.artstation.com/p/assets/images/images/065/384/440/large/maxime-gerardin-capture.jpg?1690239638",
         "description": "Including in some snow test shaders"
       },
       {
+        "assetId": 65384447,
         "type": "image",
         "url": "https://cdnb.artstation.com/p/assets/images/images/065/384/447/large/maxime-gerardin-capture01.jpg?1690239648",
         "description": null
