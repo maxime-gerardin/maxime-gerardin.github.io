@@ -265,6 +265,23 @@ function removeClientFromDescription(html) {
     return kept.join("");
 }
 
+// Extrait l'attribut title de l'<iframe> d'un player_embedded.
+function extractIframeTitle(embedHtml) {
+    if (!embedHtml) return null;
+    const iframe = embedHtml.match(/<iframe\b[^>]*>/i);
+    if (!iframe) return null;
+    const m = iframe[0].match(/\stitle\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
+    const raw = m?.[1] ?? m?.[2];
+    if (!raw) return null;
+    // htmlToText décode aussi les entités (&amp;, &quot;, etc.)
+    return htmlToText(raw).replace(/\s+/g, " ").trim() || null;
+}
+
+// Titre de l'asset : son title s'il existe, sinon le title de l'iframe.
+function getAssetTitle(asset) {
+    return asset.title?.trim() || extractIframeTitle(asset.player_embedded) || null;
+}
+
 function extractYoutubeLink(asset) {
     const embedHtml = asset.player_embedded;
     if (!embedHtml) return null;
@@ -272,7 +289,7 @@ function extractYoutubeLink(asset) {
         /src=["']https?:\/\/(?:www\.)?youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/i
     );
     if (!match) return null;
-    let linkText = asset.title ?? "Watch on Youtube"
+    const linkText = getAssetTitle(asset) ?? "Watch on Youtube";
     return { text: linkText, url: `https://www.youtube.com/watch?v=${match[1]}` };
 }
 
@@ -304,6 +321,8 @@ async function fetchProjectDetails(summary, previous) {
 
         if (!asset.has_embedded_player) continue;
 
+        const assetTitle = getAssetTitle(asset);
+
         if (asset.asset_type === "video_clip") {
             const index = videoIndex++;
             let videoUrl = await fetchArtstationVideoClip(asset.player_embedded);
@@ -315,7 +334,7 @@ async function fetchProjectDetails(summary, previous) {
                 // Fallback 2 : même position ET même description
                 if (!old) {
                     const candidate = prevVideosByPosition[index];
-                    if (candidate?.url && (candidate.description ?? null) === (asset.title || null)) {
+                    if (candidate?.url && (candidate.description ?? null) === (assetTitle || null)) {
                         old = candidate;
                     }
                 }
@@ -334,7 +353,7 @@ async function fetchProjectDetails(summary, previous) {
                 assetId: asset.id,
                 type: "video",
                 url: videoUrl,
-                description: asset.title || null,
+                description: assetTitle || null,
             });
             continue;
         }
