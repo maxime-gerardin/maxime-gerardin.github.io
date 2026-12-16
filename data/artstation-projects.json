@@ -387,6 +387,106 @@
     ]
   },
   {
+    "id": 17426980,
+    "hashId": "04Kgkw",
+    "name": "SIP - Trigger | Desert",
+    "description": "<p>Here's some breakdowns of the Desert Sequence from the music clip I had the chance to work on for Smash Into Pieces.\n<br />I was the environment artist on this project.</p>",
+    "client": "Smash Into Pieces",
+    "tags": [
+      "NoAI",
+      "pro"
+    ],
+    "coverUrl": "https://cdna.artstation.com/p/assets/covers/images/071/465/048/small_square/maxime-gerardin-maxime-gerardin-desert-thumbnail.jpg?1705260040",
+    "publishedAt": "2024-01-14T12:23:06.463-06:00",
+    "url": "https://www.artstation.com/artwork/04Kgkw",
+    "assets": [
+      {
+        "assetId": 71461338,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/750/sh010-v001.mp4",
+        "description": "Introduction shot, mountains and ground made with Gaea, Scatter with Geo-Scatter addon"
+      },
+      {
+        "assetId": 71462626,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/808/video010001-0090.mp4",
+        "description": "WIP - Shot 01"
+      },
+      {
+        "assetId": 71462738,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/823/video020001-0127.mp4",
+        "description": "Shot 02 - Closeup of the feet walking, variation between 2 versions"
+      },
+      {
+        "assetId": 71462820,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/825/sh050-v003.mp4",
+        "description": "Shot 03"
+      },
+      {
+        "assetId": 71462830,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/828/video030001-0062.mp4",
+        "description": "WIP - Shot 03"
+      },
+      {
+        "assetId": 71463029,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/844/nested-sequence-02-v002.mp4",
+        "description": "Shot 04"
+      },
+      {
+        "assetId": 71462861,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/829/sh160-v001.mp4",
+        "description": "Shot 05"
+      },
+      {
+        "assetId": 71462951,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/832/video040001-0062.mp4",
+        "description": "WIP - Shot 05"
+      },
+      {
+        "assetId": 71462987,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/837/sh030-v002.mp4",
+        "description": null
+      },
+      {
+        "assetId": 71463007,
+        "type": "video",
+        "url": "https://cdn.artstation.com/p/video_sources/001/744/842/sh080-v002.mp4",
+        "description": null
+      }
+    ],
+    "links": [
+      {
+        "text": "Link to the music clip if you want to see the whole thing",
+        "url": "https://www.youtube.com/watch?v=3NpjfRKOblg"
+      }
+    ],
+    "software": [
+      {
+        "name": "Blender",
+        "iconUrl": "https://cdna.artstation.com/p/softwares/icons/000/000/008/default/blender_icon_1024x1024.png?1570478232"
+      },
+      {
+        "name": "Gaea",
+        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/039/999/default/Gaea_Logo2_Yellow.png?1795129570"
+      },
+      {
+        "name": "After Effects",
+        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/000/003/default/aftereffects.png?1608144443"
+      },
+      {
+        "name": "Geo-Scatter",
+        "iconUrl": "https://cdn.artstation.com/static_media/placeholders/software/default.png"
+      }
+    ]
+  },
+  {
     "id": 17427546,
     "hashId": "49QgZL",
     "name": "SIP Trigger - Shipyard / Container",
@@ -620,106 +720,6 @@
       {
         "name": "After Effects",
         "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/000/003/default/aftereffects.png?1608144443"
-      }
-    ]
-  },
-  {
-    "id": 17426980,
-    "hashId": "04Kgkw",
-    "name": "SIP - Trigger | Desert",
-    "description": "<p>Here's some breakdowns of the Desert Sequence from the music clip I had the chance to work on for Smash Into Pieces.\n<br />I was the environment artist on this project.</p>",
-    "client": "Smash Into Pieces",
-    "tags": [
-      "NoAI",
-      "pro"
-    ],
-    "coverUrl": "https://cdna.artstation.com/p/assets/covers/images/071/465/048/small_square/maxime-gerardin-maxime-gerardin-desert-thumbnail.jpg?1705260040",
-    "publishedAt": "2024-01-14T12:23:06.463-06:00",
-    "url": "https://www.artstation.com/artwork/04Kgkw",
-    "assets": [
-      {
-        "assetId": 71461338,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/750/sh010-v001.mp4",
-        "description": "Introduction shot, mountains and ground made with Gaea, Scatter with Geo-Scatter addon"
-      },
-      {
-        "assetId": 71462626,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/808/video010001-0090.mp4",
-        "description": "WIP - Shot 01"
-      },
-      {
-        "assetId": 71462738,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/823/video020001-0127.mp4",
-        "description": "Shot 02 - Closeup of the feet walking, variation between 2 versions"
-      },
-      {
-        "assetId": 71462820,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/825/sh050-v003.mp4",
-        "description": "Shot 03"
-      },
-      {
-        "assetId": 71462830,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/828/video030001-0062.mp4",
-        "description": "WIP - Shot 03"
-      },
-      {
-        "assetId": 71463029,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/844/nested-sequence-02-v002.mp4",
-        "description": "Shot 04"
-      },
-      {
-        "assetId": 71462861,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/829/sh160-v001.mp4",
-        "description": "Shot 05"
-      },
-      {
-        "assetId": 71462951,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/832/video040001-0062.mp4",
-        "description": "WIP - Shot 05"
-      },
-      {
-        "assetId": 71462987,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/837/sh030-v002.mp4",
-        "description": null
-      },
-      {
-        "assetId": 71463007,
-        "type": "video",
-        "url": "https://cdn.artstation.com/p/video_sources/001/744/842/sh080-v002.mp4",
-        "description": null
-      }
-    ],
-    "links": [
-      {
-        "text": "Link to the music clip if you want to see the whole thing",
-        "url": "https://www.youtube.com/watch?v=3NpjfRKOblg"
-      }
-    ],
-    "software": [
-      {
-        "name": "Blender",
-        "iconUrl": "https://cdna.artstation.com/p/softwares/icons/000/000/008/default/blender_icon_1024x1024.png?1570478232"
-      },
-      {
-        "name": "Gaea",
-        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/039/999/default/Gaea_Logo2_Yellow.png?1795129570"
-      },
-      {
-        "name": "After Effects",
-        "iconUrl": "https://cdnb.artstation.com/p/softwares/icons/000/000/003/default/aftereffects.png?1608144443"
-      },
-      {
-        "name": "Geo-Scatter",
-        "iconUrl": "https://cdn.artstation.com/static_media/placeholders/software/default.png"
       }
     ]
   },
